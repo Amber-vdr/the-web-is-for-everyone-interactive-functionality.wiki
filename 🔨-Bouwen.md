@@ -51,7 +51,7 @@ server.post("/", function (req, res, next) {
 });
 ```
 
-In de code hieronder
+In de code hieronder wordt ervoor gezorgd dat deze gegevens die in het formulier staan, wordt meegegeven naar de api van Vini Mini en in de database wordt gepost. 
 ```js
 req.body.afgerond = false
   req.body.persoonId = 'clemozv3c3eod0bunahh71sx7'
@@ -61,4 +61,10 @@ req.body.afgerond = false
   postJson(url + '/notities', req.body).then((data) => {
     console.log(JSON.stringify(data))
     let newNotitie = { ... req.body }
+```
+
+In de code hieronder wordt er een class toegevoegd aan html elementen om JavaScript gemaakte componenten of animaties te laten zien. Zo kan elke gebruiker de essentiële functionaliteiten van de website nog gebruiken.
+```js
+// Adds a class called 'js-enabled' to show JavaScript made components on the website (animations etc.)
+document.body.classList.add("js-enabled");
 ```
