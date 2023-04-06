@@ -6,4 +6,5 @@ Ik haal momenteel al mijn inspiratie van Pinterest af. Ik heb een best moeilijk 
 ## WireFlow
 ![wireflow](https://user-images.githubusercontent.com/112861033/230305621-e2bee83b-a57a-4d44-9259-f57981ce6f28.jpeg)
 
+## Control Flow
 
