@@ -1,6 +1,6 @@
 Neem eens een kijkje door mijn wiki:
 
-* 📄  [Debriefing]()
+* 📄  [Debriefing](https://github.com/Amberhva/the-web-is-for-everyone-interactive-functionality/wiki/%F0%9F%93%84-Debriefing)
 * 🔍  [Analyseren]()
 * ✏️  [Ontwerpen]()
 * 🔨  [Bouwen]()
