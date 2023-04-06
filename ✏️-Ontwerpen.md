@@ -7,4 +7,6 @@ Ik haal momenteel al mijn inspiratie van Pinterest af. Ik heb een best moeilijk 
 ![wireflow](https://user-images.githubusercontent.com/112861033/230305621-e2bee83b-a57a-4d44-9259-f57981ce6f28.jpeg)
 
 ## Control Flow
+Hieronder heb ik de control flow getekend. Hierin laat ik de logica en structuur zien van mijn code. De control flow toont de volgorde van methodes en functies die worden uitgevoerd in de code. 
 
+![Control-Flow](https://user-images.githubusercontent.com/112861033/230403393-de550dad-da8a-4f6b-89b2-67c470695881.png)
