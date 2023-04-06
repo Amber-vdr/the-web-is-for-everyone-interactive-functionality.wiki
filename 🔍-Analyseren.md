@@ -1,0 +1,5 @@
+In deze fase heb ik geïnventariseerd wat er moet gebeuren om mijn taak uit te kunnen voeren. Ik ben de inventarisatie begonnen door eerst te kiezen welke user story ik wilde. Ik heb gekozen voor user story #13 - Als ouder wil ik in een dagboek aantekeningen kunnen maken zodat ik niet vergeet wat er is gebeurd.
+
+De user story was voor mij niet erg duidelijk. Ik heb te horen gekregen dat we iets moesten doen met notities kunnen posten op de website onder de naam van Pepijn. Er was niet echt een user story voor deze taak, dus heb ik maar degene gepakt die erop leek. Nu ik wist dat het ging om content kunnen posten, heb ik eerst gekeken naar de api van Vini Mini. Hierin kan ik dan zien wat voor content gepost wordt. Dit waren titel, beschrijving, datum en datum herinnering.
+
+Nu ik dit wist, kon ik aan de slag gaan met het schetsen van enkele ideeën.
