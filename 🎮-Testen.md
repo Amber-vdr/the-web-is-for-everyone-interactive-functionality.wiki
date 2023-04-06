@@ -18,3 +18,5 @@ Ik heb ook een hamburger menu. Wanneer je erop klikt, werkt deze ook niet meer o
 Ik heb ook een Lighthouse test gedaan om te kijken of de website responsive is. Hier kwamen twee errors uit. Bij de labels heb ik wel name toegevoegd, dus ik vind het raar dat deze error er is. Maar de anchor elements kunnen verbeterd worden op de website.
 
 ![image](https://user-images.githubusercontent.com/112861033/230307607-20a87949-8fab-4e1a-b0fc-6f6bd582e721.png)
+
+### Old devices test
